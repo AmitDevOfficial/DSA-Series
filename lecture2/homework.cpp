@@ -23,4 +23,4 @@ int main(){
     cout << "Result Product is - " << pro << endl;
     cout << "Result Divison is - " << div << endl;
     cout << "Result Reminder is - " << rem << endl;
-}
+}   
